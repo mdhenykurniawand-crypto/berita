@@ -4,7 +4,7 @@ Proyek ini adalah aplikasi berita global profesional yang dibangun menggunakan N
 
 ## Cara Mengunggah ke GitHub
 
-Gunakan perintah berikut di terminal Anda untuk menghubungkan dan mengunggah proyek ini ke repositori GitHub Anda:
+Jalankan perintah berikut di terminal Anda untuk menghubungkan dan mengunggah proyek ini ke repositori GitHub Anda:
 
 ```bash
 # 1. Inisialisasi repositori lokal
