@@ -7,22 +7,22 @@ Proyek ini adalah aplikasi berita global profesional yang dibangun menggunakan N
 Gunakan perintah berikut di terminal Anda untuk menghubungkan dan mengunggah proyek ini ke repositori GitHub Anda:
 
 ```bash
-# Inisialisasi repositori lokal
+# 1. Inisialisasi repositori lokal
 git init
 
-# Menambahkan semua perubahan
+# 2. Menambahkan semua file ke staging area
 git add .
 
-# Melakukan commit pertama
+# 3. Melakukan commit pertama
 git commit -m "feat: inisialisasi proyek berita TrenGlobal"
 
-# Menentukan branch utama ke 'main'
+# 4. Menentukan branch utama ke 'main'
 git branch -M main
 
-# Menambahkan remote origin
+# 5. Menghubungkan ke repositori GitHub Anda
 git remote add origin https://github.com/mdhenykurniawand-crypto/berita.git
 
-# Mengunggah ke GitHub
+# 6. Mengunggah kode ke GitHub
 git push -u origin main
 ```
 
