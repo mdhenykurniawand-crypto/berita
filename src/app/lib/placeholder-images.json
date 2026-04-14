@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-news",
+      "description": "Global business district at sunset",
+      "imageUrl": "https://picsum.photos/seed/news1/1200/600",
+      "imageHint": "global business"
+    },
+    {
+      "id": "tech-news",
+      "description": "Advanced technology and data visualization",
+      "imageUrl": "https://picsum.photos/seed/tech/800/500",
+      "imageHint": "technology innovation"
+    },
+    {
+      "id": "world-news",
+      "description": "Busy international airport terminal",
+      "imageUrl": "https://picsum.photos/seed/world/800/500",
+      "imageHint": "world travel"
+    },
+    {
+      "id": "finance-news",
+      "description": "Stock market trading charts",
+      "imageUrl": "https://picsum.photos/seed/finance/800/500",
+      "imageHint": "finance economy"
+    },
+    {
+      "id": "culture-news",
+      "description": "Modern art gallery exhibition",
+      "imageUrl": "https://picsum.photos/seed/culture/800/500",
+      "imageHint": "culture art"
+    }
+  ]
+}
